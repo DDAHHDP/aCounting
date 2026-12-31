@@ -1,4 +1,4 @@
-# Coinbase Tax Calculator
+# aCounting
 This project generates auditable Coinbase tax CSVs for perpetual futures and BTC Intx spot disposals. The active workflow is intentionally narrow: private inputs live under `transaction_data/`, generated reports live under `reports/`, and the default CLI mode produces the final unified report bundle.
 
 ## Original Project
